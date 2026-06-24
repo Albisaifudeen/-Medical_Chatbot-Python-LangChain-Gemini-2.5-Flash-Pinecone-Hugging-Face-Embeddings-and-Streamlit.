@@ -1,0 +1,1 @@
+# -Medical_Chatbot-Python-LangChain-Gemini-2.5-Flash-Pinecone-Hugging-Face-Embeddings-and-Streamlit.
